@@ -4983,7 +4983,7 @@
       "playerId": 89687,
       "rank": 622,
       "points": 35,
-      "isPlatinum": false,
+      "isPlatinum": true,
       "username": "HugoDees",
       "nPlayed": 3
     },
@@ -39007,7 +39007,7 @@
           "playerId": 89687,
           "rank": 481,
           "points": 10,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "HugoDees"
         },
         {
@@ -39678,7 +39678,7 @@
           "playerId": 89687,
           "rank": 79,
           "points": 15,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "HugoDees"
         },
         {
@@ -44675,7 +44675,7 @@
           "playerId": 89687,
           "rank": 279,
           "points": 10,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "HugoDees"
         },
         {
