@@ -20,20 +20,20 @@
       "nPlayed": 2
     },
     {
-      "playerId": 101615,
+      "playerId": 72080,
       "rank": 2,
-      "points": 50,
+      "points": 90,
       "isPlatinum": false,
-      "username": "rico 85",
+      "username": "NeoSonic",
       "nPlayed": 2
     },
     {
-      "playerId": 72080,
+      "playerId": 101615,
       "rank": 3,
-      "points": 50,
+      "points": 70,
       "isPlatinum": false,
-      "username": "NeoSonic",
-      "nPlayed": 1
+      "username": "rico 85",
+      "nPlayed": 3
     },
     {
       "playerId": 66676,
@@ -117,7 +117,22 @@
     {
       "id": 135185,
       "startDate": 1796234400,
-      "ranking": []
+      "ranking": [
+        {
+          "playerId": 72080,
+          "rank": 1,
+          "points": 40,
+          "isPlatinum": false,
+          "username": "NeoSonic"
+        },
+        {
+          "playerId": 101615,
+          "rank": 2,
+          "points": 20,
+          "isPlatinum": false,
+          "username": "rico 85"
+        }
+      ]
     },
     {
       "id": 135186,
@@ -151,22 +166,22 @@
   "playoffDate": "2027-01-06T19:00:00+01:00",
   "playoffRanking": [
     {
-      "playerId": 101615,
+      "playerId": 72080,
       "rank": 2,
       "championshipRank": 2,
       "isPlatinum": false,
-      "username": "rico 85",
-      "initialStack": 1200,
+      "username": "NeoSonic",
+      "initialStack": 1400,
       "qualifiedToLive": false,
       "qualifiedToOnline": false
     },
     {
-      "playerId": 72080,
+      "playerId": 101615,
       "rank": 3,
       "championshipRank": 3,
       "isPlatinum": false,
-      "username": "NeoSonic",
-      "initialStack": 1100,
+      "username": "rico 85",
+      "initialStack": 1450,
       "qualifiedToLive": false,
       "qualifiedToOnline": false
     },
