@@ -1,7 +1,7 @@
 {
   "id": 10009,
   "name": "Chope et Compagnie (St Gilles-Croix-De-Vie) - Jeudi",
-  "semiFinalNQualified": 2,
+  "semiFinalNQualified": 3,
   "bar": {
     "id": 1447,
     "name": "Chope et Compagnie (Saint-Gilles-Croix-De-Vie)",
@@ -1633,16 +1633,6 @@
   "playoffDate": "2027-01-07T19:30:00+01:00",
   "playoffRanking": [
     {
-      "playerId": 35449,
-      "rank": 3,
-      "championshipRank": 3,
-      "isPlatinum": false,
-      "username": "Vévé85",
-      "initialStack": 7550,
-      "qualifiedToLive": false,
-      "qualifiedToOnline": false
-    },
-    {
       "playerId": 33755,
       "rank": 4,
       "championshipRank": 4,
@@ -1791,8 +1781,98 @@
       "initialStack": 1000,
       "qualifiedToLive": false,
       "qualifiedToOnline": false
+    },
+    {
+      "playerId": 34601,
+      "rank": 19,
+      "championshipRank": 19,
+      "isPlatinum": false,
+      "username": "Lemagicien85",
+      "initialStack": 750,
+      "qualifiedToLive": false,
+      "qualifiedToOnline": false
+    },
+    {
+      "playerId": 65900,
+      "rank": 20,
+      "championshipRank": 20,
+      "isPlatinum": false,
+      "username": "Max0075",
+      "initialStack": 1250,
+      "qualifiedToLive": false,
+      "qualifiedToOnline": false
+    },
+    {
+      "playerId": 101100,
+      "rank": 21,
+      "championshipRank": 21,
+      "isPlatinum": false,
+      "username": "BlackVenom",
+      "initialStack": 800,
+      "qualifiedToLive": false,
+      "qualifiedToOnline": false
+    },
+    {
+      "playerId": 98821,
+      "rank": 22,
+      "championshipRank": 22,
+      "isPlatinum": false,
+      "username": "K@izen",
+      "initialStack": 700,
+      "qualifiedToLive": false,
+      "qualifiedToOnline": false
+    },
+    {
+      "playerId": 86336,
+      "rank": 23,
+      "championshipRank": 23,
+      "isPlatinum": false,
+      "username": "GhostClemkos",
+      "initialStack": 800,
+      "qualifiedToLive": false,
+      "qualifiedToOnline": false
+    },
+    {
+      "playerId": 67840,
+      "rank": 24,
+      "championshipRank": 24,
+      "isPlatinum": false,
+      "username": "Bosco",
+      "initialStack": 600,
+      "qualifiedToLive": false,
+      "qualifiedToOnline": false
+    },
+    {
+      "playerId": 90384,
+      "rank": 25,
+      "championshipRank": 25,
+      "isPlatinum": false,
+      "username": "kyliand",
+      "initialStack": 700,
+      "qualifiedToLive": false,
+      "qualifiedToOnline": false
+    },
+    {
+      "playerId": 99260,
+      "rank": 26,
+      "championshipRank": 26,
+      "isPlatinum": false,
+      "username": "Fab111",
+      "initialStack": 800,
+      "qualifiedToLive": false,
+      "qualifiedToOnline": false
+    },
+    {
+      "playerId": 43205,
+      "rank": 27,
+      "championshipRank": 27,
+      "isPlatinum": false,
+      "username": "alcapone85",
+      "initialStack": 650,
+      "qualifiedToLive": false,
+      "qualifiedToOnline": false
     }
   ],
   "playoffFinished": false,
-  "playoffMaxRank": 18
+  "playoffMaxRank": 27
 }
