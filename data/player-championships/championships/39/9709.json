@@ -4767,7 +4767,7 @@
       "playerId": 45934,
       "rank": 595,
       "points": 10,
-      "isPlatinum": false,
+      "isPlatinum": true,
       "username": "Nibor75",
       "nPlayed": 1
     },
@@ -26041,7 +26041,7 @@
           "playerId": 45934,
           "rank": 104,
           "points": 10,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "Nibor75"
         },
         {
