@@ -625,17 +625,17 @@
     },
     {
       "id": 135373,
-      "startDate": 1797359400,
+      "startDate": 1797357600,
       "ranking": []
     },
     {
       "id": 135374,
-      "startDate": 1797964200,
+      "startDate": 1797962400,
       "ranking": []
     },
     {
       "id": 135375,
-      "startDate": 1798569000,
+      "startDate": 1798567200,
       "ranking": []
     }
   ],
@@ -648,7 +648,7 @@
     93403,
     78428
   ],
-  "playoffDate": "2027-01-05T19:30:00+01:00",
+  "playoffDate": "2027-01-05T19:00:00+01:00",
   "playoffRanking": [
     {
       "playerId": 68512,
