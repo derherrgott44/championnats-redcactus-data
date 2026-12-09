@@ -12,8 +12,16 @@
   "hasPlayoff": true,
   "ranking": [
     {
-      "playerId": 98106,
+      "playerId": 101615,
       "rank": 1,
+      "points": 120,
+      "isPlatinum": false,
+      "username": "rico 85",
+      "nPlayed": 4
+    },
+    {
+      "playerId": 98106,
+      "rank": 2,
       "points": 110,
       "isPlatinum": false,
       "username": "cv-gate",
@@ -21,19 +29,11 @@
     },
     {
       "playerId": 72080,
-      "rank": 2,
+      "rank": 3,
       "points": 90,
       "isPlatinum": false,
       "username": "NeoSonic",
       "nPlayed": 2
-    },
-    {
-      "playerId": 101615,
-      "rank": 3,
-      "points": 70,
-      "isPlatinum": false,
-      "username": "rico 85",
-      "nPlayed": 3
     },
     {
       "playerId": 66676,
@@ -44,8 +44,24 @@
       "nPlayed": 1
     },
     {
-      "playerId": 82211,
+      "playerId": 103179,
       "rank": 5,
+      "points": 30,
+      "isPlatinum": false,
+      "username": "aspirateur_kleptomane_1032",
+      "nPlayed": 1
+    },
+    {
+      "playerId": 103174,
+      "rank": 6,
+      "points": 20,
+      "isPlatinum": false,
+      "username": "l77vlp",
+      "nPlayed": 1
+    },
+    {
+      "playerId": 82211,
+      "rank": 7,
       "points": 20,
       "isPlatinum": false,
       "username": "lestyle",
@@ -137,7 +153,29 @@
     {
       "id": 135186,
       "startDate": 1796839200,
-      "ranking": []
+      "ranking": [
+        {
+          "playerId": 101615,
+          "rank": 1,
+          "points": 50,
+          "isPlatinum": false,
+          "username": "rico 85"
+        },
+        {
+          "playerId": 103179,
+          "rank": 2,
+          "points": 30,
+          "isPlatinum": false,
+          "username": "aspirateur_kleptomane_1032"
+        },
+        {
+          "playerId": 103174,
+          "rank": 3,
+          "points": 20,
+          "isPlatinum": false,
+          "username": "l77vlp"
+        }
+      ]
     },
     {
       "id": 135187,
@@ -167,22 +205,22 @@
   "playoffDate": "2027-01-06T19:00:00+01:00",
   "playoffRanking": [
     {
-      "playerId": 72080,
+      "playerId": 98106,
       "rank": 2,
       "championshipRank": 2,
       "isPlatinum": false,
-      "username": "NeoSonic",
-      "initialStack": 1400,
+      "username": "cv-gate",
+      "initialStack": 1450,
       "qualifiedToLive": false,
       "qualifiedToOnline": false
     },
     {
-      "playerId": 101615,
+      "playerId": 72080,
       "rank": 3,
       "championshipRank": 3,
       "isPlatinum": false,
-      "username": "rico 85",
-      "initialStack": 1450,
+      "username": "NeoSonic",
+      "initialStack": 1400,
       "qualifiedToLive": false,
       "qualifiedToOnline": false
     },
@@ -197,9 +235,29 @@
       "qualifiedToOnline": false
     },
     {
-      "playerId": 82211,
+      "playerId": 103179,
       "rank": 5,
       "championshipRank": 5,
+      "isPlatinum": false,
+      "username": "aspirateur_kleptomane_1032",
+      "initialStack": 1100,
+      "qualifiedToLive": false,
+      "qualifiedToOnline": false
+    },
+    {
+      "playerId": 103174,
+      "rank": 6,
+      "championshipRank": 6,
+      "isPlatinum": false,
+      "username": "l77vlp",
+      "initialStack": 1050,
+      "qualifiedToLive": false,
+      "qualifiedToOnline": false
+    },
+    {
+      "playerId": 82211,
+      "rank": 7,
+      "championshipRank": 7,
       "isPlatinum": false,
       "username": "lestyle",
       "initialStack": 1050,

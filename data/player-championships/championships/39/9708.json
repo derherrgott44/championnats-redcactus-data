@@ -5519,7 +5519,7 @@
       "playerId": 63522,
       "rank": 689,
       "points": 30,
-      "isPlatinum": false,
+      "isPlatinum": true,
       "username": "Syseco",
       "nPlayed": 2
     },
@@ -35144,7 +35144,7 @@
           "playerId": 63522,
           "rank": 349,
           "points": 10,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "Syseco"
         },
         {
@@ -36578,7 +36578,7 @@
           "playerId": 63522,
           "rank": 54,
           "points": 20,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "Syseco"
         },
         {
