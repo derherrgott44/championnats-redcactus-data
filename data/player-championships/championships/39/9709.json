@@ -4823,7 +4823,7 @@
       "playerId": 82965,
       "rank": 602,
       "points": 10,
-      "isPlatinum": false,
+      "isPlatinum": true,
       "username": "Sandra H",
       "nPlayed": 1
     },
@@ -30351,7 +30351,7 @@
           "playerId": 82965,
           "rank": 114,
           "points": 10,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "Sandra H"
         },
         {
