@@ -1,7 +1,7 @@
 {
   "id": 9975,
   "name": "Bubar - Mercredi",
-  "semiFinalNQualified": 1,
+  "semiFinalNQualified": 2,
   "bar": {
     "id": 1976,
     "name": "Bubar",
@@ -1024,16 +1024,6 @@
   "playoffDate": "2027-01-06T19:30:00+01:00",
   "playoffRanking": [
     {
-      "playerId": 17683,
-      "rank": 2,
-      "championshipRank": 2,
-      "isPlatinum": false,
-      "username": "rylorin",
-      "initialStack": 7250,
-      "qualifiedToLive": false,
-      "qualifiedToOnline": false
-    },
-    {
       "playerId": 86554,
       "rank": 3,
       "championshipRank": 3,
@@ -1102,8 +1092,98 @@
       "initialStack": 1300,
       "qualifiedToLive": false,
       "qualifiedToOnline": false
+    },
+    {
+      "playerId": 97904,
+      "rank": 10,
+      "championshipRank": 10,
+      "isPlatinum": false,
+      "username": "lapeuf",
+      "initialStack": 1200,
+      "qualifiedToLive": false,
+      "qualifiedToOnline": false
+    },
+    {
+      "playerId": 99676,
+      "rank": 11,
+      "championshipRank": 11,
+      "isPlatinum": false,
+      "username": "asoxys",
+      "initialStack": 1100,
+      "qualifiedToLive": false,
+      "qualifiedToOnline": false
+    },
+    {
+      "playerId": 100716,
+      "rank": 12,
+      "championshipRank": 12,
+      "isPlatinum": false,
+      "username": "Sit&Godzilla",
+      "initialStack": 900,
+      "qualifiedToLive": false,
+      "qualifiedToOnline": false
+    },
+    {
+      "playerId": 79831,
+      "rank": 13,
+      "championshipRank": 13,
+      "isPlatinum": false,
+      "username": "Vo2ka",
+      "initialStack": 750,
+      "qualifiedToLive": false,
+      "qualifiedToOnline": false
+    },
+    {
+      "playerId": 99574,
+      "rank": 14,
+      "championshipRank": 14,
+      "isPlatinum": false,
+      "username": "Thomasto2709",
+      "initialStack": 600,
+      "qualifiedToLive": false,
+      "qualifiedToOnline": false
+    },
+    {
+      "playerId": 82206,
+      "rank": 15,
+      "championshipRank": 15,
+      "isPlatinum": false,
+      "username": "Saytam",
+      "initialStack": 700,
+      "qualifiedToLive": false,
+      "qualifiedToOnline": false
+    },
+    {
+      "playerId": 97553,
+      "rank": 16,
+      "championshipRank": 16,
+      "isPlatinum": false,
+      "username": "Ddddur",
+      "initialStack": 600,
+      "qualifiedToLive": false,
+      "qualifiedToOnline": false
+    },
+    {
+      "playerId": 99458,
+      "rank": 17,
+      "championshipRank": 17,
+      "isPlatinum": false,
+      "username": "Paul2caff",
+      "initialStack": 600,
+      "qualifiedToLive": false,
+      "qualifiedToOnline": false
+    },
+    {
+      "playerId": 99863,
+      "rank": 18,
+      "championshipRank": 18,
+      "isPlatinum": false,
+      "username": "TChikybrrrr",
+      "initialStack": 700,
+      "qualifiedToLive": false,
+      "qualifiedToOnline": false
     }
   ],
   "playoffFinished": false,
-  "playoffMaxRank": 9
+  "playoffMaxRank": 18
 }
