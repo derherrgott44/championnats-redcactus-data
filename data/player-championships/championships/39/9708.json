@@ -9767,7 +9767,7 @@
       "playerId": 59773,
       "rank": 1220,
       "points": 10,
-      "isPlatinum": false,
+      "isPlatinum": true,
       "username": "ImFanatics",
       "nPlayed": 1
     },
@@ -32419,7 +32419,7 @@
           "playerId": 59773,
           "rank": 355,
           "points": 10,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "ImFanatics"
         },
         {
