@@ -14,94 +14,102 @@
     {
       "playerId": 16044,
       "rank": 1,
-      "points": 385,
+      "points": 445,
       "isPlatinum": false,
       "username": "Into.",
+      "nPlayed": 8
+    },
+    {
+      "playerId": 98821,
+      "rank": 2,
+      "points": 360,
+      "isPlatinum": false,
+      "username": "K@izen",
       "nPlayed": 7
     },
     {
       "playerId": 82176,
-      "rank": 2,
-      "points": 330,
+      "rank": 3,
+      "points": 340,
       "isPlatinum": false,
       "username": "Kévin.g",
-      "nPlayed": 4
-    },
-    {
-      "playerId": 98821,
-      "rank": 3,
-      "points": 320,
-      "isPlatinum": false,
-      "username": "K@izen",
-      "nPlayed": 6
+      "nPlayed": 5
     },
     {
       "playerId": 68512,
       "rank": 4,
-      "points": 295,
+      "points": 305,
       "isPlatinum": false,
       "username": "ZenRiser",
-      "nPlayed": 6
+      "nPlayed": 7
+    },
+    {
+      "playerId": 94424,
+      "rank": 5,
+      "points": 240,
+      "isPlatinum": false,
+      "username": "TapisMan44",
+      "nPlayed": 5
     },
     {
       "playerId": 102683,
-      "rank": 5,
-      "points": 200,
+      "rank": 6,
+      "points": 225,
       "isPlatinum": false,
       "username": "Lahaine44",
-      "nPlayed": 3
+      "nPlayed": 4
     },
     {
       "playerId": 95470,
-      "rank": 6,
+      "rank": 7,
       "points": 190,
       "isPlatinum": false,
       "username": "el reactivator",
       "nPlayed": 4
     },
     {
-      "playerId": 94424,
-      "rank": 7,
-      "points": 160,
+      "playerId": 72080,
+      "rank": 8,
+      "points": 170,
       "isPlatinum": false,
-      "username": "TapisMan44",
+      "username": "NeoSonic",
+      "nPlayed": 4
+    },
+    {
+      "playerId": 102270,
+      "rank": 9,
+      "points": 165,
+      "isPlatinum": false,
+      "username": "Tom333",
       "nPlayed": 4
     },
     {
       "playerId": 95157,
-      "rank": 8,
+      "rank": 10,
       "points": 150,
       "isPlatinum": false,
       "username": "Usap44",
       "nPlayed": 2
     },
     {
-      "playerId": 72080,
-      "rank": 9,
-      "points": 135,
+      "playerId": 93607,
+      "rank": 11,
+      "points": 115,
       "isPlatinum": false,
-      "username": "NeoSonic",
+      "username": "Dinor",
       "nPlayed": 3
     },
     {
       "playerId": 55541,
-      "rank": 10,
+      "rank": 12,
       "points": 100,
       "isPlatinum": false,
       "username": "Tanguy_RC",
       "nPlayed": 1
     },
     {
-      "playerId": 93607,
-      "rank": 11,
-      "points": 100,
-      "isPlatinum": false,
-      "username": "Dinor",
-      "nPlayed": 2
-    },
-    {
       "playerId": 100737,
-      "rank": 12,
+      "rank": 13,
       "points": 100,
       "isPlatinum": false,
       "username": "KeyKong",
@@ -109,31 +117,31 @@
     },
     {
       "playerId": 84914,
-      "rank": 13,
+      "rank": 14,
       "points": 70,
       "isPlatinum": false,
       "username": "NicoAno",
       "nPlayed": 1
     },
     {
+      "playerId": 87521,
+      "rank": 15,
+      "points": 70,
+      "isPlatinum": false,
+      "username": "Sparkling44",
+      "nPlayed": 1
+    },
+    {
       "playerId": 98106,
-      "rank": 14,
+      "rank": 16,
       "points": 70,
       "isPlatinum": false,
       "username": "cv-gate",
       "nPlayed": 2
     },
     {
-      "playerId": 102270,
-      "rank": 15,
-      "points": 65,
-      "isPlatinum": false,
-      "username": "Tom333",
-      "nPlayed": 3
-    },
-    {
       "playerId": 93904,
-      "rank": 16,
+      "rank": 17,
       "points": 60,
       "isPlatinum": false,
       "username": "Capianox",
@@ -141,15 +149,23 @@
     },
     {
       "playerId": 50258,
-      "rank": 17,
+      "rank": 18,
       "points": 50,
       "isPlatinum": false,
       "username": "donguax",
       "nPlayed": 1
     },
     {
+      "playerId": 98470,
+      "rank": 19,
+      "points": 50,
+      "isPlatinum": false,
+      "username": "T1meo",
+      "nPlayed": 1
+    },
+    {
       "playerId": 81575,
-      "rank": 18,
+      "rank": 20,
       "points": 45,
       "isPlatinum": false,
       "username": "Pantaleimon",
@@ -157,7 +173,7 @@
     },
     {
       "playerId": 46813,
-      "rank": 19,
+      "rank": 21,
       "points": 40,
       "isPlatinum": false,
       "username": "RomAlv",
@@ -165,7 +181,7 @@
     },
     {
       "playerId": 76387,
-      "rank": 20,
+      "rank": 22,
       "points": 40,
       "isPlatinum": false,
       "username": "Xelmis",
@@ -173,7 +189,7 @@
     },
     {
       "playerId": 78865,
-      "rank": 21,
+      "rank": 23,
       "points": 40,
       "isPlatinum": false,
       "username": "Toma 44",
@@ -181,7 +197,7 @@
     },
     {
       "playerId": 93557,
-      "rank": 22,
+      "rank": 24,
       "points": 35,
       "isPlatinum": false,
       "username": "azehola",
@@ -189,7 +205,7 @@
     },
     {
       "playerId": 95098,
-      "rank": 23,
+      "rank": 25,
       "points": 30,
       "isPlatinum": false,
       "username": "C***R*",
@@ -197,7 +213,7 @@
     },
     {
       "playerId": 1862,
-      "rank": 24,
+      "rank": 26,
       "points": 30,
       "isPlatinum": true,
       "username": "arthemus",
@@ -205,15 +221,23 @@
     },
     {
       "playerId": 24188,
-      "rank": 25,
+      "rank": 27,
       "points": 30,
       "isPlatinum": false,
       "username": "GoTeiX",
       "nPlayed": 1
     },
     {
+      "playerId": 79198,
+      "rank": 28,
+      "points": 30,
+      "isPlatinum": false,
+      "username": "BIDIDA",
+      "nPlayed": 1
+    },
+    {
       "playerId": 102662,
-      "rank": 26,
+      "rank": 29,
       "points": 30,
       "isPlatinum": false,
       "username": "phiphi26",
@@ -221,7 +245,7 @@
     },
     {
       "playerId": 94694,
-      "rank": 27,
+      "rank": 30,
       "points": 25,
       "isPlatinum": false,
       "username": "Milton77",
@@ -229,7 +253,7 @@
     },
     {
       "playerId": 27073,
-      "rank": 28,
+      "rank": 31,
       "points": 20,
       "isPlatinum": false,
       "username": "Gwendaloux",
@@ -237,23 +261,39 @@
     },
     {
       "playerId": 92017,
-      "rank": 29,
+      "rank": 32,
       "points": 20,
       "isPlatinum": false,
       "username": "ENIOTNA",
       "nPlayed": 1
     },
     {
+      "playerId": 98745,
+      "rank": 33,
+      "points": 20,
+      "isPlatinum": false,
+      "username": "Pekee",
+      "nPlayed": 1
+    },
+    {
       "playerId": 99816,
-      "rank": 30,
+      "rank": 34,
       "points": 20,
       "isPlatinum": false,
       "username": "Martin_gg",
       "nPlayed": 2
     },
     {
+      "playerId": 98238,
+      "rank": 35,
+      "points": 20,
+      "isPlatinum": false,
+      "username": "Nico 44",
+      "nPlayed": 2
+    },
+    {
       "playerId": 92085,
-      "rank": 31,
+      "rank": 36,
       "points": 15,
       "isPlatinum": false,
       "username": "Darongby",
@@ -261,26 +301,34 @@
     },
     {
       "playerId": 102486,
-      "rank": 32,
+      "rank": 37,
       "points": 15,
       "isPlatinum": false,
       "username": "Yuiitsu",
       "nPlayed": 1
     },
     {
+      "playerId": 75246,
+      "rank": 38,
+      "points": 10,
+      "isPlatinum": false,
+      "username": "Chris44",
+      "nPlayed": 1
+    },
+    {
       "playerId": 93903,
-      "rank": 33,
+      "rank": 39,
       "points": 10,
       "isPlatinum": false,
       "username": "Bambou233",
       "nPlayed": 1
     },
     {
-      "playerId": 98238,
-      "rank": 34,
+      "playerId": 94670,
+      "rank": 40,
       "points": 10,
       "isPlatinum": false,
-      "username": "Nico 44",
+      "username": "NICOLAS44Nantes",
       "nPlayed": 1
     }
   ],
@@ -834,7 +882,120 @@
     {
       "id": 135374,
       "startDate": 1797962400,
-      "ranking": []
+      "ranking": [
+        {
+          "playerId": 102270,
+          "rank": 1,
+          "points": 100,
+          "isPlatinum": false,
+          "username": "Tom333"
+        },
+        {
+          "playerId": 94424,
+          "rank": 2,
+          "points": 80,
+          "isPlatinum": false,
+          "username": "TapisMan44"
+        },
+        {
+          "playerId": 87521,
+          "rank": 3,
+          "points": 70,
+          "isPlatinum": false,
+          "username": "Sparkling44"
+        },
+        {
+          "playerId": 16044,
+          "rank": 4,
+          "points": 60,
+          "isPlatinum": false,
+          "username": "Into."
+        },
+        {
+          "playerId": 98470,
+          "rank": 5,
+          "points": 50,
+          "isPlatinum": false,
+          "username": "T1meo"
+        },
+        {
+          "playerId": 98821,
+          "rank": 6,
+          "points": 40,
+          "isPlatinum": false,
+          "username": "K@izen"
+        },
+        {
+          "playerId": 72080,
+          "rank": 7,
+          "points": 35,
+          "isPlatinum": false,
+          "username": "NeoSonic"
+        },
+        {
+          "playerId": 79198,
+          "rank": 8,
+          "points": 30,
+          "isPlatinum": false,
+          "username": "BIDIDA"
+        },
+        {
+          "playerId": 102683,
+          "rank": 9,
+          "points": 25,
+          "isPlatinum": false,
+          "username": "Lahaine44"
+        },
+        {
+          "playerId": 98745,
+          "rank": 10,
+          "points": 20,
+          "isPlatinum": false,
+          "username": "Pekee"
+        },
+        {
+          "playerId": 93607,
+          "rank": 11,
+          "points": 15,
+          "isPlatinum": false,
+          "username": "Dinor"
+        },
+        {
+          "playerId": 75246,
+          "rank": 12,
+          "points": 10,
+          "isPlatinum": false,
+          "username": "Chris44"
+        },
+        {
+          "playerId": 82176,
+          "rank": 13,
+          "points": 10,
+          "isPlatinum": false,
+          "username": "Kévin.g"
+        },
+        {
+          "playerId": 68512,
+          "rank": 14,
+          "points": 10,
+          "isPlatinum": false,
+          "username": "ZenRiser"
+        },
+        {
+          "playerId": 98238,
+          "rank": 15,
+          "points": 10,
+          "isPlatinum": false,
+          "username": "Nico 44"
+        },
+        {
+          "playerId": 94670,
+          "rank": 16,
+          "points": 10,
+          "isPlatinum": false,
+          "username": "NICOLAS44Nantes"
+        }
+      ]
     },
     {
       "id": 135375,
@@ -857,12 +1018,12 @@
   "playoffDate": "2027-01-05T19:00:00+01:00",
   "playoffRanking": [
     {
-      "playerId": 98821,
+      "playerId": 82176,
       "rank": 3,
       "championshipRank": 3,
       "isPlatinum": false,
-      "username": "K@izen",
-      "initialStack": 2450,
+      "username": "Kévin.g",
+      "initialStack": 2200,
       "qualifiedToLive": false,
       "qualifiedToOnline": false
     },
@@ -872,24 +1033,34 @@
       "championshipRank": 4,
       "isPlatinum": false,
       "username": "ZenRiser",
-      "initialStack": 2300,
+      "initialStack": 2650,
+      "qualifiedToLive": false,
+      "qualifiedToOnline": false
+    },
+    {
+      "playerId": 94424,
+      "rank": 5,
+      "championshipRank": 5,
+      "isPlatinum": false,
+      "username": "TapisMan44",
+      "initialStack": 1700,
       "qualifiedToLive": false,
       "qualifiedToOnline": false
     },
     {
       "playerId": 102683,
-      "rank": 5,
-      "championshipRank": 5,
+      "rank": 6,
+      "championshipRank": 6,
       "isPlatinum": false,
       "username": "Lahaine44",
-      "initialStack": 1100,
+      "initialStack": 1400,
       "qualifiedToLive": false,
       "qualifiedToOnline": false
     },
     {
       "playerId": 95470,
-      "rank": 6,
-      "championshipRank": 6,
+      "rank": 7,
+      "championshipRank": 7,
       "isPlatinum": false,
       "username": "el reactivator",
       "initialStack": 1300,
@@ -897,42 +1068,32 @@
       "qualifiedToOnline": false
     },
     {
-      "playerId": 94424,
-      "rank": 7,
-      "championshipRank": 7,
+      "playerId": 72080,
+      "rank": 8,
+      "championshipRank": 8,
       "isPlatinum": false,
-      "username": "TapisMan44",
-      "initialStack": 1150,
+      "username": "NeoSonic",
+      "initialStack": 1200,
+      "qualifiedToLive": false,
+      "qualifiedToOnline": false
+    },
+    {
+      "playerId": 102270,
+      "rank": 9,
+      "championshipRank": 9,
+      "isPlatinum": false,
+      "username": "Tom333",
+      "initialStack": 1200,
       "qualifiedToLive": false,
       "qualifiedToOnline": false
     },
     {
       "playerId": 95157,
-      "rank": 8,
-      "championshipRank": 8,
-      "isPlatinum": false,
-      "username": "Usap44",
-      "initialStack": 800,
-      "qualifiedToLive": false,
-      "qualifiedToOnline": false
-    },
-    {
-      "playerId": 72080,
-      "rank": 9,
-      "championshipRank": 9,
-      "isPlatinum": false,
-      "username": "NeoSonic",
-      "initialStack": 950,
-      "qualifiedToLive": false,
-      "qualifiedToOnline": false
-    },
-    {
-      "playerId": 55541,
       "rank": 10,
       "championshipRank": 10,
       "isPlatinum": false,
-      "username": "Tanguy_RC",
-      "initialStack": 600,
+      "username": "Usap44",
+      "initialStack": 800,
       "qualifiedToLive": false,
       "qualifiedToOnline": false
     },
@@ -942,14 +1103,24 @@
       "championshipRank": 11,
       "isPlatinum": false,
       "username": "Dinor",
-      "initialStack": 700,
+      "initialStack": 850,
+      "qualifiedToLive": false,
+      "qualifiedToOnline": false
+    },
+    {
+      "playerId": 55541,
+      "rank": 12,
+      "championshipRank": 12,
+      "isPlatinum": false,
+      "username": "Tanguy_RC",
+      "initialStack": 600,
       "qualifiedToLive": false,
       "qualifiedToOnline": false
     },
     {
       "playerId": 100737,
-      "rank": 12,
-      "championshipRank": 12,
+      "rank": 13,
+      "championshipRank": 13,
       "isPlatinum": false,
       "username": "KeyKong",
       "initialStack": 700,
@@ -958,8 +1129,8 @@
     },
     {
       "playerId": 84914,
-      "rank": 13,
-      "championshipRank": 13,
+      "rank": 14,
+      "championshipRank": 14,
       "isPlatinum": false,
       "username": "NicoAno",
       "initialStack": 600,
@@ -967,9 +1138,19 @@
       "qualifiedToOnline": false
     },
     {
+      "playerId": 87521,
+      "rank": 15,
+      "championshipRank": 15,
+      "isPlatinum": false,
+      "username": "Sparkling44",
+      "initialStack": 600,
+      "qualifiedToLive": false,
+      "qualifiedToOnline": false
+    },
+    {
       "playerId": 98106,
-      "rank": 14,
-      "championshipRank": 14,
+      "rank": 16,
+      "championshipRank": 16,
       "isPlatinum": false,
       "username": "cv-gate",
       "initialStack": 650,
@@ -977,19 +1158,9 @@
       "qualifiedToOnline": false
     },
     {
-      "playerId": 102270,
-      "rank": 15,
-      "championshipRank": 15,
-      "isPlatinum": false,
-      "username": "Tom333",
-      "initialStack": 700,
-      "qualifiedToLive": false,
-      "qualifiedToOnline": false
-    },
-    {
       "playerId": 93904,
-      "rank": 16,
-      "championshipRank": 16,
+      "rank": 17,
+      "championshipRank": 17,
       "isPlatinum": false,
       "username": "Capianox",
       "initialStack": 600,
@@ -998,21 +1169,11 @@
     },
     {
       "playerId": 50258,
-      "rank": 17,
-      "championshipRank": 17,
-      "isPlatinum": false,
-      "username": "donguax",
-      "initialStack": 550,
-      "qualifiedToLive": false,
-      "qualifiedToOnline": false
-    },
-    {
-      "playerId": 81575,
       "rank": 18,
       "championshipRank": 18,
       "isPlatinum": false,
-      "username": "Pantaleimon",
-      "initialStack": 600,
+      "username": "donguax",
+      "initialStack": 550,
       "qualifiedToLive": false,
       "qualifiedToOnline": false
     }
