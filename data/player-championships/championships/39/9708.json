@@ -191,7 +191,7 @@
       "playerId": 26404,
       "rank": 23,
       "points": 285,
-      "isPlatinum": false,
+      "isPlatinum": true,
       "username": "christotoff44",
       "nPlayed": 15
     },
@@ -9599,7 +9599,7 @@
       "playerId": 16292,
       "rank": 1199,
       "points": 10,
-      "isPlatinum": false,
+      "isPlatinum": true,
       "username": "FloRCL59",
       "nPlayed": 1
     },
@@ -11726,7 +11726,7 @@
           "playerId": 26404,
           "rank": 72,
           "points": 15,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "christotoff44"
         },
         {
@@ -17437,7 +17437,7 @@
           "playerId": 26404,
           "rank": 379,
           "points": 10,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "christotoff44"
         },
         {
@@ -20446,7 +20446,7 @@
           "playerId": 26404,
           "rank": 248,
           "points": 10,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "christotoff44"
         },
         {
@@ -20894,7 +20894,7 @@
           "playerId": 16292,
           "rank": 312,
           "points": 10,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "FloRCL59"
         },
         {
@@ -24743,7 +24743,7 @@
           "playerId": 26404,
           "rank": 298,
           "points": 10,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "christotoff44"
         },
         {
@@ -27059,7 +27059,7 @@
           "playerId": 26404,
           "rank": 64,
           "points": 15,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "christotoff44"
         },
         {
@@ -30208,7 +30208,7 @@
           "playerId": 26404,
           "rank": 14,
           "points": 55,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "christotoff44"
         },
         {
@@ -33203,7 +33203,7 @@
           "playerId": 26404,
           "rank": 2,
           "points": 90,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "christotoff44"
         },
         {
@@ -37857,7 +37857,7 @@
           "playerId": 26404,
           "rank": 167,
           "points": 10,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "christotoff44"
         },
         {
@@ -41804,7 +41804,7 @@
           "playerId": 26404,
           "rank": 233,
           "points": 10,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "christotoff44"
         },
         {
@@ -44750,7 +44750,7 @@
           "playerId": 26404,
           "rank": 140,
           "points": 10,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "christotoff44"
         },
         {
@@ -49600,7 +49600,7 @@
           "playerId": 26404,
           "rank": 321,
           "points": 10,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "christotoff44"
         },
         {
@@ -52350,7 +52350,7 @@
           "playerId": 26404,
           "rank": 216,
           "points": 10,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "christotoff44"
         },
         {
@@ -56094,7 +56094,7 @@
           "playerId": 26404,
           "rank": 258,
           "points": 10,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "christotoff44"
         },
         {
@@ -59467,7 +59467,7 @@
           "playerId": 26404,
           "rank": 256,
           "points": 10,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "christotoff44"
         },
         {
@@ -62868,7 +62868,7 @@
           "playerId": 26404,
           "rank": 268,
           "points": 10,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "christotoff44"
         },
         {
@@ -63775,6 +63775,7 @@
     77646,
     93403,
     78428,
+    96567,
     28888,
     37306
   ]
