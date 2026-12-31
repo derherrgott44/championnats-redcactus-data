@@ -47,7 +47,7 @@
       "playerId": 28766,
       "rank": 5,
       "points": 400,
-      "isPlatinum": false,
+      "isPlatinum": true,
       "username": "Thor2031",
       "nPlayed": 14
     },
@@ -4455,7 +4455,7 @@
       "playerId": 87991,
       "rank": 556,
       "points": 20,
-      "isPlatinum": false,
+      "isPlatinum": true,
       "username": "Fiyah",
       "nPlayed": 2
     },
@@ -4559,7 +4559,7 @@
       "playerId": 69602,
       "rank": 569,
       "points": 20,
-      "isPlatinum": false,
+      "isPlatinum": true,
       "username": "Karchy",
       "nPlayed": 2
     },
@@ -5639,7 +5639,7 @@
       "playerId": 71083,
       "rank": 704,
       "points": 10,
-      "isPlatinum": false,
+      "isPlatinum": true,
       "username": "Shyyyl",
       "nPlayed": 1
     },
@@ -6420,7 +6420,7 @@
           "playerId": 28766,
           "rank": 10,
           "points": 65,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "Thor2031"
         },
         {
@@ -9541,7 +9541,7 @@
           "playerId": 28766,
           "rank": 166,
           "points": 10,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "Thor2031"
         },
         {
@@ -13697,7 +13697,7 @@
           "playerId": 28766,
           "rank": 106,
           "points": 10,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "Thor2031"
         },
         {
@@ -15292,7 +15292,7 @@
           "playerId": 28766,
           "rank": 1,
           "points": 100,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "Thor2031"
         },
         {
@@ -17510,7 +17510,7 @@
           "playerId": 28766,
           "rank": 11,
           "points": 65,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "Thor2031"
         },
         {
@@ -20379,7 +20379,7 @@
           "playerId": 28766,
           "rank": 125,
           "points": 10,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "Thor2031"
         },
         {
@@ -20883,7 +20883,7 @@
           "playerId": 71083,
           "rank": 197,
           "points": 10,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "Shyyyl"
         },
         {
@@ -21338,7 +21338,7 @@
           "playerId": 69602,
           "rank": 262,
           "points": 10,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "Karchy"
         },
         {
@@ -23451,7 +23451,7 @@
           "playerId": 28766,
           "rank": 269,
           "points": 10,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "Thor2031"
         },
         {
@@ -23884,7 +23884,7 @@
           "playerId": 28766,
           "rank": 46,
           "points": 15,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "Thor2031"
         },
         {
@@ -24920,7 +24920,7 @@
           "playerId": 69602,
           "rank": 194,
           "points": 10,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "Karchy"
         },
         {
@@ -26053,7 +26053,7 @@
           "playerId": 28766,
           "rank": 60,
           "points": 10,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "Thor2031"
         },
         {
@@ -28943,7 +28943,7 @@
           "playerId": 28766,
           "rank": 160,
           "points": 10,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "Thor2031"
         },
         {
@@ -29244,7 +29244,7 @@
           "playerId": 87991,
           "rank": 203,
           "points": 10,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "Fiyah"
         },
         {
@@ -29985,7 +29985,7 @@
           "playerId": 28766,
           "rank": 16,
           "points": 50,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "Thor2031"
         },
         {
@@ -33288,7 +33288,7 @@
           "playerId": 28766,
           "rank": 189,
           "points": 10,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "Thor2031"
         },
         {
@@ -34218,7 +34218,7 @@
           "playerId": 28766,
           "rank": 36,
           "points": 20,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "Thor2031"
         },
         {
@@ -36338,7 +36338,7 @@
           "playerId": 28766,
           "rank": 50,
           "points": 15,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "Thor2031"
         },
         {
@@ -37185,7 +37185,7 @@
           "playerId": 87991,
           "rank": 171,
           "points": 10,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "Fiyah"
         },
         {
@@ -37653,15 +37653,23 @@
   ],
   "alreadyQualified": [
     94984,
+    25707,
+    99222,
+    58691,
     90633,
     74105,
+    68512,
     81820,
+    28500,
     28463,
     77646,
+    79615,
     93403,
     78428,
     96567,
     28888,
-    37306
+    37306,
+    99298,
+    99090
   ]
 }

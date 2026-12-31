@@ -12,20 +12,20 @@
   "hasPlayoff": true,
   "ranking": [
     {
-      "playerId": 101615,
+      "playerId": 72080,
       "rank": 1,
+      "points": 180,
+      "isPlatinum": false,
+      "username": "NeoSonic",
+      "nPlayed": 4
+    },
+    {
+      "playerId": 101615,
+      "rank": 2,
       "points": 150,
       "isPlatinum": false,
       "username": "rico 85",
       "nPlayed": 5
-    },
-    {
-      "playerId": 72080,
-      "rank": 2,
-      "points": 140,
-      "isPlatinum": false,
-      "username": "NeoSonic",
-      "nPlayed": 3
     },
     {
       "playerId": 98106,
@@ -36,8 +36,16 @@
       "nPlayed": 2
     },
     {
-      "playerId": 103174,
+      "playerId": 71327,
       "rank": 4,
+      "points": 60,
+      "isPlatinum": false,
+      "username": "raphy85",
+      "nPlayed": 1
+    },
+    {
+      "playerId": 103174,
+      "rank": 5,
       "points": 40,
       "isPlatinum": false,
       "username": "l77vlp",
@@ -45,7 +53,7 @@
     },
     {
       "playerId": 66676,
-      "rank": 5,
+      "rank": 6,
       "points": 40,
       "isPlatinum": false,
       "username": "batist",
@@ -53,15 +61,31 @@
     },
     {
       "playerId": 103179,
-      "rank": 6,
+      "rank": 7,
       "points": 30,
       "isPlatinum": false,
       "username": "aspirateur_kleptomane_1032",
       "nPlayed": 1
     },
     {
+      "playerId": 104319,
+      "rank": 8,
+      "points": 30,
+      "isPlatinum": false,
+      "username": "Thomas1989",
+      "nPlayed": 1
+    },
+    {
+      "playerId": 80854,
+      "rank": 9,
+      "points": 20,
+      "isPlatinum": false,
+      "username": "cyril85",
+      "nPlayed": 1
+    },
+    {
       "playerId": 82211,
-      "rank": 7,
+      "rank": 10,
       "points": 20,
       "isPlatinum": false,
       "username": "lestyle",
@@ -212,31 +236,68 @@
     {
       "id": 135189,
       "startDate": 1798653600,
-      "ranking": []
+      "ranking": [
+        {
+          "playerId": 71327,
+          "rank": 1,
+          "points": 60,
+          "isPlatinum": false,
+          "username": "raphy85"
+        },
+        {
+          "playerId": 72080,
+          "rank": 2,
+          "points": 40,
+          "isPlatinum": false,
+          "username": "NeoSonic"
+        },
+        {
+          "playerId": 104319,
+          "rank": 3,
+          "points": 30,
+          "isPlatinum": false,
+          "username": "Thomas1989"
+        },
+        {
+          "playerId": 80854,
+          "rank": 4,
+          "points": 20,
+          "isPlatinum": false,
+          "username": "cyril85"
+        }
+      ]
     }
   ],
   "alreadyQualified": [
     94984,
+    25707,
+    99222,
+    58691,
     90633,
     74105,
+    68512,
     81820,
+    28500,
     28463,
     77646,
+    79615,
     93403,
     78428,
     96567,
     28888,
-    37306
+    37306,
+    99298,
+    99090
   ],
   "playoffDate": "2027-01-06T19:00:00+01:00",
   "playoffRanking": [
     {
-      "playerId": 72080,
+      "playerId": 101615,
       "rank": 2,
       "championshipRank": 2,
       "isPlatinum": false,
-      "username": "NeoSonic",
-      "initialStack": 1850,
+      "username": "rico 85",
+      "initialStack": 2500,
       "qualifiedToLive": false,
       "qualifiedToOnline": false
     },
@@ -251,9 +312,19 @@
       "qualifiedToOnline": false
     },
     {
-      "playerId": 103174,
+      "playerId": 71327,
       "rank": 4,
       "championshipRank": 4,
+      "isPlatinum": false,
+      "username": "raphy85",
+      "initialStack": 1150,
+      "qualifiedToLive": false,
+      "qualifiedToOnline": false
+    },
+    {
+      "playerId": 103174,
+      "rank": 5,
+      "championshipRank": 5,
       "isPlatinum": false,
       "username": "l77vlp",
       "initialStack": 1200,
@@ -262,8 +333,8 @@
     },
     {
       "playerId": 66676,
-      "rank": 5,
-      "championshipRank": 5,
+      "rank": 6,
+      "championshipRank": 6,
       "isPlatinum": false,
       "username": "batist",
       "initialStack": 1100,
@@ -272,8 +343,8 @@
     },
     {
       "playerId": 103179,
-      "rank": 6,
-      "championshipRank": 6,
+      "rank": 7,
+      "championshipRank": 7,
       "isPlatinum": false,
       "username": "aspirateur_kleptomane_1032",
       "initialStack": 1100,
@@ -281,11 +352,21 @@
       "qualifiedToOnline": false
     },
     {
-      "playerId": 82211,
-      "rank": 7,
-      "championshipRank": 7,
+      "playerId": 104319,
+      "rank": 8,
+      "championshipRank": 8,
       "isPlatinum": false,
-      "username": "lestyle",
+      "username": "Thomas1989",
+      "initialStack": 1100,
+      "qualifiedToLive": false,
+      "qualifiedToOnline": false
+    },
+    {
+      "playerId": 80854,
+      "rank": 9,
+      "championshipRank": 9,
+      "isPlatinum": false,
+      "username": "cyril85",
       "initialStack": 1050,
       "qualifiedToLive": false,
       "qualifiedToOnline": false

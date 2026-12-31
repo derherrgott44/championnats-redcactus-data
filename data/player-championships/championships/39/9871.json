@@ -191,7 +191,7 @@
       "playerId": 73852,
       "rank": 23,
       "points": 140,
-      "isPlatinum": false,
+      "isPlatinum": true,
       "username": "Florent44",
       "nPlayed": 5
     },
@@ -425,7 +425,7 @@
           "playerId": 73852,
           "rank": 5,
           "points": 50,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "Florent44"
         },
         {
@@ -703,7 +703,7 @@
           "playerId": 73852,
           "rank": 12,
           "points": 10,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "Florent44"
         },
         {
@@ -1813,7 +1813,7 @@
           "playerId": 73852,
           "rank": 15,
           "points": 10,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "Florent44"
         },
         {
@@ -2049,7 +2049,7 @@
           "playerId": 73852,
           "rank": 15,
           "points": 10,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "Florent44"
         },
         {
@@ -2090,7 +2090,7 @@
           "playerId": 73852,
           "rank": 4,
           "points": 60,
-          "isPlatinum": false,
+          "isPlatinum": true,
           "username": "Florent44"
         },
         {
@@ -2168,16 +2168,24 @@
   ],
   "alreadyQualified": [
     94984,
+    25707,
+    99222,
+    58691,
     90633,
     74105,
+    68512,
     81820,
+    28500,
     28463,
     77646,
+    79615,
     93403,
     78428,
     96567,
     28888,
-    37306
+    37306,
+    99298,
+    99090
   ],
   "playoffDate": "2027-01-05T19:15:00+01:00",
   "playoffRanking": [
